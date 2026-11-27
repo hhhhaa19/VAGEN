@@ -51,10 +51,12 @@ def figures(root,out,title):
         save(fig,out,'difficulty')
     methods=[s for s in names if s!='B']
     if methods:
-        categories=['Opportunities','Comparable text','Notes','Changed actions','Improved actions']
-        keys=['opportunities','comparable','notes','changed_actions','improved_actions']
         fig,axes=plt.subplots(1,len(methods),figsize=(max(6,3.5*len(methods)),4.3),squeeze=False,layout='constrained')
         for ax,s in zip(axes[0],methods):
+            categories=['Opportunities','Comparable text' if s=='D1' else 'Policy checks','Notes','Changed actions','Better than draft','Then succeeded']
+            keys=['opportunities','comparable' if s=='D1' else 'checked','notes','changed_actions','improved_actions','improved_then_success']
+            if summaries[s]['funnel'][keys[1]] is None:
+                del categories[1];del keys[1]
             vals=[summaries[s]['funnel'][k] for k in keys]
             ax.barh(categories[::-1],vals[::-1],color='#4b6888')
             for i,v in enumerate(vals[::-1]):
