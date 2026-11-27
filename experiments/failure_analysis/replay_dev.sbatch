@@ -16,5 +16,5 @@ for setting in B R; do
     --input "/projects/p53316/bowu2026-cpu/VAGEN/exps/verify-dev/smoke_rerun200/val_sokoban_vision_sr_paper_dev_${setting}/validation/0.jsonl" \
     --config examples/train/sokoban/val_sokoban_vision_sr_paper_dev.yaml \
     --setting "$setting" --out "$ROOT/dev_archive/$setting/episodes"
-  python3 experiments/failure_analysis/analyze.py --run "$ROOT/dev_archive/$setting" --out "$ROOT/dev_archive/$setting/analysis"
+  bash /projects/p53316/run.sh env PYTHONPATH="$PWD/verl:$PWD" python experiments/failure_analysis/analyze.py --run "$ROOT/dev_archive/$setting" --out "$ROOT/dev_archive/$setting/analysis"
 done

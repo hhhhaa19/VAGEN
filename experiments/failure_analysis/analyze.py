@@ -163,7 +163,7 @@ def analyze_episode(rec):
             before_distance = board.distance(state)
             next_state = board.move(state,action)
             after_distance = board.distance(next_state)
-            row = dict(seed=rec["seed"],turn=k,action_idx=i,action=action,
+            row = dict(setting=rec["setting"],seed=rec["seed"],turn=k,action_idx=i,action=action,
                        blocked=next_state==state,pushed_box=next_state[1]!=state[1],
                        d_before=before_distance,d_after=after_distance,solvable_after=after_distance is not None,
                        actions_left=future_budget+len(actions)-i-1,
@@ -191,7 +191,8 @@ def analyze_episode(rec):
         draft_state = board.play(start,event["draft"]["actions"])
         draft_distance = board.distance(draft_state)
         note = event["note"] is not None
-        row = dict(seed=rec["seed"],turn=k,format_ok=event["format_correct"],n_actions=len(actions),
+        previous_events=[e for e in rec['events'] if e['executed'] and e['turn']<k]
+        row = dict(setting=rec["setting"],seed=rec["seed"],turn=k,initial_distance=d0,format_ok=event["format_correct"],n_actions=len(actions),
                    d_before=d_before,d_after=d_after,action_quality=improvement(d_before,d_after),
                    draft_perception=perception,final_perception=final_perception,previous_prediction=prediction,
                    perception_f1=spatial_f1(event['final']['perception'],event['before']['relations']),
@@ -203,7 +204,13 @@ def analyze_episode(rec):
                    draft_distance=draft_distance,revision_quality=improvement(draft_distance,d_after) if note else "not_revised",
                    repeats_ineffective=event["repeats_ineffective"],success=rec["success"],
                    draft_actions=event["draft"]["actions"],final_actions=event["final"]["actions"],
-                   note_text=event["note"])
+                   note_text=event["note"],
+                   draft_text=event['draft']['text'],final_text=event['final']['text'],
+                   perception_parsed=event['final']['perception_parsed'],prediction_parsed=event['final']['prediction_parsed'],
+                   true_relations=event['before']['relations'],
+                   turn_effective=start[0]!=state[0],same_image=event['same_image'],
+                   same_answer_as_prev=event['final']['actions']==previous_events[-1]['final']['actions'] if previous_events else None,
+                   remaining_action_budget=future_budget)
         row["detection"] = (
             "TP" if note and prediction=="wrong" else "FP" if note else "FN" if prediction=="wrong" else "TN"
         ) if row["comparable"] else "not_comparable"
@@ -224,9 +231,12 @@ def analyze_episode(rec):
         classification = "DRIFT"
     else:
         classification = "SLOW"
-    summary = dict(seed=rec["seed"],success=rec["success"],failure_type=classification,
+    first_bad=next((t for t in turn_rows if t['turn']==first_bad_turn),None)
+    summary = dict(setting=rec['setting'],seed=rec["seed"],success=rec["success"],failure_type=classification,
                    initial_distance=d0,final_distance=end_distance,turns=rec["turns"],actions=len(action_rows),
                    first_bad_turn=first_bad_turn,recoverable_at_next_feedback=bool(not rec["success"] and recoverable),
+                   first_bad_perception=first_bad['final_perception'] if first_bad else None,
+                   remaining_action_budget=(rec['max_turns']-rec['turns'])*rec['max_actions_per_turn'],
                    end_reason=rec.get("end_reason"),events=dict(flags),
                    completion_tokens=rec.get("completion_tokens"),prompt_tokens=rec.get("prompt_tokens"),
                    retry_completion_tokens=rec.get("retry_completion_tokens"),retry_prompt_tokens=rec.get("retry_prompt_tokens"),
