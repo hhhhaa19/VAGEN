@@ -6,6 +6,8 @@ import json
 import os
 from pathlib import Path
 import subprocess
+import re
+import struct
 import time
 import yaml
 
@@ -35,6 +37,14 @@ def main():
         weights = sorted(set(json.loads(index.read_text())["weight_map"].values())) if index.exists() else ["model.safetensors"]
         for weight in weights:
             assert os.access(ckpt / weight, os.R_OK), f"Unreadable: {ckpt / weight}"
+        model_config=json.loads((ckpt/'config.json').read_text())
+        if model_config.get('tie_word_embeddings') is not True:
+            names=set()
+            for weight in weights:
+                with (ckpt/weight).open('rb') as f:
+                    length=struct.unpack('<Q',f.read(8))[0]
+                    names.update(json.loads(f.read(length)))
+            assert 'lm_head.weight' in names, 'No saved lm_head and top-level tie_word_embeddings is not true; refusing random output-head initialization'
         prompt = Path("vagen/envs/sokoban/utils/prompt.py")
         patched = prompt.read_text().count("AFTER all actions")
         assert patched == (2 if args.model == "newprompt" else 0), (args.model, patched)
@@ -49,6 +59,8 @@ def main():
         record = dict(
             started_at=time.time(), model=args.model, setting=args.setting,
             checkpoint=str(ckpt), weight_files=[dict(name=w, size=(ckpt/w).stat().st_size, mtime=(ckpt/w).stat().st_mtime) for w in weights],
+            model_config_sha256=digest(ckpt/'config.json'),
+            tie_word_embeddings=json.loads((ckpt/'config.json').read_text()).get('tie_word_embeddings'),
             code_commit=subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip(),
             code_dirty=subprocess.check_output(["git", "status", "--porcelain", "--untracked-files=no"], text=True).strip(),
             config=str(Path(args.config).resolve()), config_sha256=digest(args.config),
@@ -62,6 +74,8 @@ def main():
         (out / "manifest.json").write_text(json.dumps(record, indent=2))
         print(json.dumps({"prepared": str(out), "model": args.model, "setting": args.setting, "episodes": len(seeds), "prompt_patch_matches": patched}))
     else:
+        log=(out/'run.log').read_text(errors='replace')
+        assert not re.search(r'lm_head\.weight\s*\|\s*MISSING',log), 'Invalid model load: output head was randomly initialized'
         rows = [json.loads(line) for line in (out/"validation/0.jsonl").read_text().splitlines() if line.strip()]
         events = [json.loads(p.read_text()) for p in (out/"episodes").glob("seed_*.json")]
         assert len(rows) == len(events) == len(seeds), (len(rows), len(events), len(seeds))

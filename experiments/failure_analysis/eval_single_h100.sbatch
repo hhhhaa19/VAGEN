@@ -28,7 +28,7 @@ for pair in ${FA_PAIRS:-newprompt:B newprompt:D1 newprompt:O main400:B main400:D
   case "$model" in
     newprompt) repo="$ROOT/VAGEN-newprompt"; ckpt=/projects/p53316/hhhhaa19/checkpoints/newprompt_w5_step100/huggingface ;;
     main400) repo="$ROOT/VAGEN-original"; ckpt=/projects/p53316/hhhhaa19/VAGEN/exps/vagen-experiments/sokoban_bi_level_gae_paper_full_qwen25vl3b/verl_checkpoints/global_step_400/actor/huggingface ;;
-    a100_default) repo="$ROOT/VAGEN-original"; ckpt=/projects/p53316/hhhhaa19/checkpoints/a100_default_step401/huggingface ;;
+    a100_default) repo="$ROOT/VAGEN-original"; ckpt=${FA_A100_CHECKPOINT:-/projects/p53316/hhhhaa19/checkpoints/a100_default_step401/huggingface} ;;
     *) exit 2 ;;
   esac
   case "$setting" in
