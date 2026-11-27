@@ -32,9 +32,13 @@ def figures(root,out,title):
         ax.bar(names,vals,bottom=bottom,color=color,label=LABELS[category],width=.6)
         for i,v in enumerate(vals):
             if v:
-                ax.text(i,bottom[i]+v/2,str(v),ha='center',va='center',fontsize=11,color='white' if category!='LOOP' else '#202020')
+                if v<10:
+                    ax.annotate(str(v),xy=(i+.3,bottom[i]+v/2),xytext=(5,0),textcoords='offset points',ha='left',va='center',fontsize=10,color='#303030')
+                else:
+                    ax.text(i,bottom[i]+v/2,str(v),ha='center',va='center',fontsize=11,color='white' if category!='LOOP' else '#202020')
         bottom+=vals
     ax.set_ylabel('Episodes'); ax.set_title(title)
+    ax.set_xlim(-.55,len(names)-.45)
     ax.legend(loc='upper left',bbox_to_anchor=(1.01,1),frameon=False,fontsize=10)
     save(fig,out,'outcomes')
     base=summaries.get('B')
