@@ -20,7 +20,7 @@ unset RAY_ADDRESS
 date
 nvidia-smi --query-gpu=name,memory.total --format=csv,noheader
 cd "$ROOT/VAGEN-original"
-bash /projects/p53316/run.sh python experiments/failure_analysis/test_harness.py
+bash /projects/p53316/run.sh env PYTHONPATH="$PWD/verl:$PWD" python experiments/failure_analysis/test_harness.py
 failed=0
 # Priority order is fixed before observing any final test outcomes.
 for pair in ${FA_PAIRS:-newprompt:B newprompt:D1 newprompt:O main400:B main400:D1 main400:O main400:G main400:R a100_default:B}; do
@@ -43,7 +43,7 @@ for pair in ${FA_PAIRS:-newprompt:B newprompt:D1 newprompt:O main400:B main400:D
   export EXPERIMENT_NAME="fa_${model}_${setting}" EXPERIMENT_DIR="$out"
   export RAY_TMPDIR="/tmp/haotian-fa-${SLURM_JOB_ID}-${model}-${setting}"
   mkdir -p "$RAY_TMPDIR"
-  bash /projects/p53316/run.sh python experiments/failure_analysis/preflight.py prepare --out "$out" --config "$val" --checkpoint "$ckpt" --model "$model" --setting "$setting"
+  bash /projects/p53316/run.sh env PYTHONPATH="$repo/verl:$repo" python experiments/failure_analysis/preflight.py prepare --out "$out" --config "$val" --checkpoint "$ckpt" --model "$model" --setting "$setting"
   date
   echo "START $model $setting"
   if bash /projects/p53316/run.sh bash examples/train/sokoban/train_bi_level_gae_sr_qwen25vl3b.sh \
@@ -59,7 +59,7 @@ for pair in ${FA_PAIRS:-newprompt:B newprompt:D1 newprompt:O main400:B main400:D
     ray_kwargs.ray_init.num_cpus=8 \
     actor_rollout_ref.rollout.agent.num_workers=4 \
     reward.num_workers=2; then
-    if ! bash /projects/p53316/run.sh python experiments/failure_analysis/preflight.py check --out "$out" --config "$val"; then
+    if ! bash /projects/p53316/run.sh env PYTHONPATH="$repo/verl:$repo" python experiments/failure_analysis/preflight.py check --out "$out" --config "$val"; then
       echo "FAILED LOG INTEGRITY $model $setting"; failed=1
     fi
   else
