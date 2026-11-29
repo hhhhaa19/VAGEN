@@ -30,7 +30,10 @@ TAG=${TAG:-step400}
 [ -r "$CKPT/config.json" ] || { echo "cannot read $CKPT" >&2; exit 1; }
 for w in "$CKPT"/*.safetensors; do [ -r "$w" ] || { echo "cannot read $w" >&2; exit 1; }; done
 [ -f "$V/$D/$VAL" ] || { echo "no $D/$VAL" >&2; exit 1; }
-echo "ckpt=$CKPT tag=$TAG val=$VAL commit=$(git -C "$V" rev-parse --short HEAD)"
+# Compute nodes have no git, so read the commit from .git directly.
+ref=$(sed -n 's/^ref: //p' "$V/.git/HEAD")
+commit=$(cat "$V/.git/${ref:-HEAD}" 2>/dev/null || grep " $ref$" "$V/.git/packed-refs" | cut -d" " -f1)
+echo "ckpt=$CKPT tag=$TAG val=$VAL commit=${commit:0:7}"
 # The newprompt checkpoint needs prompt.patch applied (2); every other checkpoint needs 0.
 echo "prompt check: $(grep -c "AFTER all actions" "$V/vagen/envs/sokoban/utils/prompt.py") AFTER-all-actions rules"
 GREEDY="actor_rollout_ref.rollout.val_kwargs.do_sample=False actor_rollout_ref.rollout.val_kwargs.temperature=0 actor_rollout_ref.rollout.val_kwargs.top_p=1.0"
