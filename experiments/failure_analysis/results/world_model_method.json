@@ -1,0 +1,16 @@
+{
+  "scope": "Exploratory post-hoc diagnostics on existing B logs only",
+  "models": 3,
+  "episodes": 768,
+  "new_model_inference_calls": 0,
+  "bootstrap_replicates": 1000,
+  "bootstrap_unit": "episode, retain all turns",
+  "script_sha256": "ac9e41b330f9edd465cd771beaf153daa66372e4a7da684320e1986cebea4baa",
+  "caveats": [
+    "No image intervention was performed; pairing gaps do not prove causal visual use.",
+    "Changed-transition subsets are selected by the policies; cross-model scores are not matched-state comparisons.",
+    "True-state persistence uses privileged state and is an offline diagnostic, not a deployable policy.",
+    "Scores use the original exact parser; unparseable predictions remain scored, not discarded.",
+    "Confidence intervals summarize this episode set; they do not resolve repeated-map or training-seed dependence."
+  ]
+}

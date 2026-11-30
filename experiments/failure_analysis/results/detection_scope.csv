@@ -1,0 +1,5 @@
+model,trajectory,measure,TP,FP,FN,TN,comparable,precision,recall
+A_test,D1,actual_D1,0,0,0,0,0,,
+A_test,Ofull,hypothetical_D1_on_Ofull_trajectory,0,0,0,0,0,,
+B_test,D1,actual_D1,32,0,222,41,295,1.0,0.12598425196850394
+B_test,Ofull,hypothetical_D1_on_Ofull_trajectory,40,23,177,54,294,0.6349206349206349,0.18433179723502305

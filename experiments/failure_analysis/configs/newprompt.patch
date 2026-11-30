@@ -1,0 +1,24 @@
+diff --git a/vagen/envs/sokoban/utils/prompt.py b/vagen/envs/sokoban/utils/prompt.py
+index 7166b62..562d3b5 100644
+--- a/vagen/envs/sokoban/utils/prompt.py
++++ b/vagen/envs/sokoban/utils/prompt.py
+@@ -97,6 +97,9 @@ Rules for <perception> and <prediction>:
+   "X is <vertical> and <horizontal> of the player".
+ - Do NOT use the word `same` alone.
+ - Do not include any extra information.
++- <perception> describes the current image, before you act.
++- <prediction> describes the state AFTER all actions in your <answer> have been executed, relative to where the player will be then. Do not describe the actions themselves.
++- Most moves leave these coarse relations unchanged; if a relation will not change, copy it from your <perception>.
+ 
+ Rules for <answer>:
+ - Output 1 to {max_actions_per_step} action(s).
+@@ -178,6 +181,9 @@ Rules for <perception> and <prediction>:
+   "X is <vertical> and <horizontal> of the player".
+ - Do NOT use the word `same` alone.
+ - Do not include any extra information.
++- <perception> describes the current image, before you act.
++- <prediction> describes the state AFTER all actions in your <answer> have been executed, relative to where the player will be then. Do not describe the actions themselves.
++- Most moves leave these coarse relations unchanged; if a relation will not change, copy it from your <perception>.
+ 
+ Rules for <answer>:
+ - Output 1 to {max_actions_per_step} action(s).

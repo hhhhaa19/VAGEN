@@ -1,0 +1,11 @@
+model,setting,notes,answer_list_changed,accepted_directions_changed
+A_test,B,0,0,0
+A_test,G,306,22,22
+A_test,R,27,2,2
+A_test,D1,0,0,0
+A_test,Ofull,21,1,0
+B_test,B,0,0,0
+B_test,G,306,10,10
+B_test,R,30,3,2
+B_test,D1,32,17,17
+B_test,Ofull,247,13,13

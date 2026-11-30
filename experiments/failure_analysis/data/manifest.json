@@ -1,0 +1,206 @@
+{
+  "schema": "derived-events-v1",
+  "groups": [
+    {
+      "group": "initial_a100_default_B",
+      "phase": "initial",
+      "file": "data/initial_a100_default_B.jsonl.gz",
+      "episodes": 256,
+      "max_turns": 5,
+      "setting": "B",
+      "sha256": "da1e58a568a15150bd3ee526cc75ee8d8aa5c28e7c164937beea771a2fafb6bb"
+    },
+    {
+      "group": "initial_main400_B",
+      "phase": "initial",
+      "file": "data/initial_main400_B.jsonl.gz",
+      "episodes": 256,
+      "max_turns": 3,
+      "setting": "B",
+      "sha256": "18c7bc17b70cf60b20573ffe2ad267462697681e898f0153ea23d2d6f402dc4d"
+    },
+    {
+      "group": "initial_main400_D1",
+      "phase": "initial",
+      "file": "data/initial_main400_D1.jsonl.gz",
+      "episodes": 256,
+      "max_turns": 3,
+      "setting": "D1",
+      "sha256": "ada9dd4f0c6d23fa323d5c8eacf51ed34e3866ef797e1b300d0198241ab92c7e"
+    },
+    {
+      "group": "initial_main400_G",
+      "phase": "initial",
+      "file": "data/initial_main400_G.jsonl.gz",
+      "episodes": 256,
+      "max_turns": 3,
+      "setting": "G",
+      "sha256": "9bc88da2e2d39d705803d975a2674c3c197e428e36a24c6a144e440654bdaed2"
+    },
+    {
+      "group": "initial_main400_O",
+      "phase": "initial",
+      "file": "data/initial_main400_O.jsonl.gz",
+      "episodes": 256,
+      "max_turns": 3,
+      "setting": "O",
+      "sha256": "5b4a5038c5b3d74fe8788ccd2da1b5d63197bcc6180806af177de4675c4c22ca"
+    },
+    {
+      "group": "initial_main400_R",
+      "phase": "initial",
+      "file": "data/initial_main400_R.jsonl.gz",
+      "episodes": 256,
+      "max_turns": 3,
+      "setting": "R",
+      "sha256": "cdb1577986da2aa9dd698254341b2fd47cd6381f55b46d5b63c1632b789541b0"
+    },
+    {
+      "group": "initial_newprompt_B",
+      "phase": "initial",
+      "file": "data/initial_newprompt_B.jsonl.gz",
+      "episodes": 256,
+      "max_turns": 3,
+      "setting": "B",
+      "sha256": "6d373cded063bc90df91beefeb28e6ba349dd5427f2a431bd4b0d7edb0c329df"
+    },
+    {
+      "group": "initial_newprompt_D1",
+      "phase": "initial",
+      "file": "data/initial_newprompt_D1.jsonl.gz",
+      "episodes": 256,
+      "max_turns": 3,
+      "setting": "D1",
+      "sha256": "6d12512a0d2971bce95c929627e0360d571c574deee9b245bc9c3987104c66c5"
+    },
+    {
+      "group": "initial_newprompt_O",
+      "phase": "initial",
+      "file": "data/initial_newprompt_O.jsonl.gz",
+      "episodes": 256,
+      "max_turns": 3,
+      "setting": "O",
+      "sha256": "551c5927cc68c7e8d4d658561c353cdd9933893a46bdeba38fd3503e102050bb"
+    },
+    {
+      "group": "five_turn_newprompt_B",
+      "phase": "posthoc_five_turn",
+      "file": "data/five_turn_newprompt_B.jsonl.gz",
+      "episodes": 256,
+      "max_turns": 5,
+      "setting": "B",
+      "sha256": "a34ea4ae181f2da753ca2358fcd36dc2c0d8b7f5fc915114d1085e10343b37d1"
+    },
+    {
+      "group": "five_turn_newprompt_D1",
+      "phase": "posthoc_five_turn",
+      "file": "data/five_turn_newprompt_D1.jsonl.gz",
+      "episodes": 256,
+      "max_turns": 5,
+      "setting": "D1",
+      "sha256": "5d9f53496b4ce0b0e994c1271386f4c97b454dd0df5fc683f64fff0d40521e60"
+    },
+    {
+      "group": "five_turn_newprompt_O",
+      "phase": "posthoc_five_turn",
+      "file": "data/five_turn_newprompt_O.jsonl.gz",
+      "episodes": 256,
+      "max_turns": 5,
+      "setting": "O",
+      "sha256": "20cef2658a4e74fb4eddbde9e91f60eb7879ec091cb29827d958031fcb6a6c7f"
+    },
+    {
+      "group": "formal_A_test_B",
+      "phase": "formal",
+      "file": "data/formal_A_test_B.jsonl.gz",
+      "episodes": 256,
+      "max_turns": 3,
+      "setting": "B",
+      "sha256": "a3091d8d8022e87af8c2bb72c23b89fae68ad74a25ba1d6750f4e7fd327ae2ad"
+    },
+    {
+      "group": "formal_A_test_D1",
+      "phase": "formal",
+      "file": "data/formal_A_test_D1.jsonl.gz",
+      "episodes": 256,
+      "max_turns": 3,
+      "setting": "D1",
+      "sha256": "c8c737640d5db7622c77b7a0d82f6873ea7563c7d2a67df5abe815c3eb2f80be"
+    },
+    {
+      "group": "formal_A_test_G",
+      "phase": "formal",
+      "file": "data/formal_A_test_G.jsonl.gz",
+      "episodes": 256,
+      "max_turns": 3,
+      "setting": "G",
+      "sha256": "a38514972758c5021c3cafecb8af33450ceb9eeb43c3147a5a20a6047b05d25f"
+    },
+    {
+      "group": "formal_A_test_Ofull",
+      "phase": "formal",
+      "file": "data/formal_A_test_Ofull.jsonl.gz",
+      "episodes": 256,
+      "max_turns": 3,
+      "setting": "Ofull",
+      "sha256": "839328a8a66e0de75f3677dcb2d5aabe101e978bc24538c68165c32bc78eec6e"
+    },
+    {
+      "group": "formal_A_test_R",
+      "phase": "formal",
+      "file": "data/formal_A_test_R.jsonl.gz",
+      "episodes": 256,
+      "max_turns": 3,
+      "setting": "R",
+      "sha256": "738cae06af722a8ed264eaba856c71b269e06b4a403cd5b7ee64ea3957475eac"
+    },
+    {
+      "group": "formal_B_test_B",
+      "phase": "formal",
+      "file": "data/formal_B_test_B.jsonl.gz",
+      "episodes": 256,
+      "max_turns": 3,
+      "setting": "B",
+      "sha256": "1f9bd8f7275c9f940e685b3989ca17f83aecb85ded926b46f7b71630ce340e21"
+    },
+    {
+      "group": "formal_B_test_D1",
+      "phase": "formal",
+      "file": "data/formal_B_test_D1.jsonl.gz",
+      "episodes": 256,
+      "max_turns": 3,
+      "setting": "D1",
+      "sha256": "6fd713702a32587372da427bd6089971277d9b84ff1ab81cee4292d036b80d82"
+    },
+    {
+      "group": "formal_B_test_G",
+      "phase": "formal",
+      "file": "data/formal_B_test_G.jsonl.gz",
+      "episodes": 256,
+      "max_turns": 3,
+      "setting": "G",
+      "sha256": "2b6ae47a5826026fc892e7580a17ca135eb7022e49a6ecd01cd6927ab756f774"
+    },
+    {
+      "group": "formal_B_test_Ofull",
+      "phase": "formal",
+      "file": "data/formal_B_test_Ofull.jsonl.gz",
+      "episodes": 256,
+      "max_turns": 3,
+      "setting": "Ofull",
+      "sha256": "743f31c50a1f2cfa217ef00f5713ba72e8e84d3dc94299df4b963c8f395a6a94"
+    },
+    {
+      "group": "formal_B_test_R",
+      "phase": "formal",
+      "file": "data/formal_B_test_R.jsonl.gz",
+      "episodes": 256,
+      "max_turns": 3,
+      "setting": "R",
+      "sha256": "2a46ec8299b7f5a47d76c384c914a054ac1f2afe9cf64bd430970fdc1b4f663e"
+    }
+  ],
+  "total_episode_evaluations": 5632,
+  "unique_test_maps": 256,
+  "description": "Structured, derived replay evidence. Original multilingual model text is omitted; invalid answer strings are represented by stable identifiers. Stored F1 values are computed from the original text before extraction, not recomputed from this archive. Each record retains its source SHA-256."
+}

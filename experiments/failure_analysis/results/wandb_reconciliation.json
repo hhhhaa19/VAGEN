@@ -1,0 +1,104 @@
+{
+  "status": "full-log scoring reconciliation passed; generation discrepancy root cause unresolved",
+  "historical_run": "qx6hyfqc",
+  "historical_checkpoint_step": 100,
+  "historical_successes": 112.0,
+  "independent_successes": 125.0,
+  "historical": {
+    "episodes": 256,
+    "turns": 591,
+    "perception_f1": 0.6111111111111112,
+    "prediction_f1": 0.5824873096446701,
+    "copy_perception_f1": 0.5836153412295545,
+    "prediction_gain_over_copy": -0.0011280315848843925,
+    "changed_turns": 115,
+    "changed_prediction_f1": 0.28695652173913044,
+    "changed_copy_perception_f1": 0.3123188405797101,
+    "first_turn_perception_f1": 0.701171875
+  },
+  "independent": {
+    "episodes": 256,
+    "turns": 562,
+    "perception_f1": 0.7170818505338078,
+    "prediction_f1": 0.7121886120996441,
+    "copy_perception_f1": 0.6854982206405694,
+    "prediction_gain_over_copy": 0.026690391459074703,
+    "changed_turns": 91,
+    "changed_prediction_f1": 0.42857142857142855,
+    "changed_copy_perception_f1": 0.3983516483516483,
+    "first_turn_perception_f1": 0.7734375
+  },
+  "old_scoring_result_reproduced": true,
+  "independent_analysis_reproduced_with_same_scorer": true,
+  "replay_checks": {
+    "historical": 256,
+    "independent": 256,
+    "outcomes_match_raw_logs": true,
+    "initial_replayed_grids_identical": 256
+  },
+  "text_prompts_identical": 256,
+  "first_response_differences": 155,
+  "first_action_differences": 65,
+  "full_output_identical": 56,
+  "action_sequence_differences": 100,
+  "outcome_pairs": {
+    "both_success": 112,
+    "both_failure": 131,
+    "historical_failure_independent_success": 13,
+    "historical_success_independent_failure": 0
+  },
+  "changed_outcome_seeds": [
+    10002,
+    10047,
+    10050,
+    10282,
+    10547,
+    10928,
+    10980,
+    10995,
+    11082,
+    11138,
+    11219,
+    11667,
+    11842
+  ],
+  "changed_outcome_initial_distance": {
+    "1": 11,
+    "2": 2
+  },
+  "all_changed_outcomes_diverge_at_first_response": true,
+  "wandb_aggregate_checks": {
+    "traj_success": {
+      "raw_mean": 0.4375,
+      "wandb_value": 0.4375
+    },
+    "env_seed": {
+      "raw_mean": 10856.328125,
+      "wandb_value": 10856.328125
+    },
+    "state_estimation_reward": {
+      "raw_mean": 8.174715909090908,
+      "wandb_value": 8.17471590909091
+    },
+    "transition_prediction_reward": {
+      "raw_mean": 7.669566761363636,
+      "wandb_value": 7.669566761363637
+    },
+    "format_correct_rate": {
+      "raw_mean": 0.9986979166666666,
+      "wandb_value": 0.9986979166666666
+    }
+  },
+  "new_gpu_inference_calls": 0,
+  "implications": [
+    "Both reported numeric sets are reproducible from their respective logs with the same scorer.",
+    "The discrepancy is present in generated responses, including the first turn, rather than only the scoring/averaging formula.",
+    "Do not count the 13 additional baseline successes as gains from D1 or O.",
+    "Use the independent B/D1/O evaluation consistently in the extension table and label historical training validation separately.",
+    "The old near-zero prediction gain over copying and new small positive gain belong to different trajectory sets."
+  ],
+  "remaining_unknowns": [
+    "Why training-time rollout and independently loaded checkpoint generate different responses: weight synchronization/export, engine/batching/numeric behavior or code differences remain unisolated.",
+    "Historical full JSONL omits images; 32 W&B sample screenshots were checked previously. The full replay validates seed-based map reconstruction and scoring, not every historical image delivered to the model."
+  ]
+}

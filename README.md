@@ -423,3 +423,7 @@ If you find our framework and paper useful, we appreciate it if you could cite o
   url={https://arxiv.org/abs/2510.16907}
 }
 ```
+
+## Self-verification failure analysis
+
+The team extension and reproducible replay evidence are documented in [experiments/failure_analysis](experiments/failure_analysis/README.md). The archive distinguishes formal comparisons, supporting baselines, and post-hoc diagnostics.

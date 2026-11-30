@@ -1,0 +1,4 @@
+setting,turns,episodes,successes,success_rate,three_turn_successes,perception_f1,prediction_f1,opportunities,comparable,checked,notes,changed_actions,improved_actions,improved_then_success,completion_tokens,completion_delta_vs_B
+B,5,256,125,0.48828125,125,0.6723300970873787,0.6617111650485437,568,554,0,0,0,0,0,71552,0
+D1,5,256,125,0.48828125,125,0.6771844660194175,0.6665655339805825,568,552,552,84,30,3,0,78444,6892
+O,5,256,125,0.48828125,125,0.6932645631067961,0.6632281553398058,568,555,562,519,41,7,0,116679,45127

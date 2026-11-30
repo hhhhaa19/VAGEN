@@ -1,0 +1,39 @@
+{
+  "status": "repaired_and_validated",
+  "excluded_job": 4084889,
+  "rerun_job": 4086804,
+  "cpu_probe_job": 4086801,
+  "diagnosis": "Transformers 5 loaded legacy top-level tie_word_embeddings as False, then randomly initialized missing lm_head.weight",
+  "configuration_change": {
+    "tie_word_embeddings": {
+      "before": "absent",
+      "after": true
+    }
+  },
+  "no_other_configuration_change": true,
+  "original_tensor_files_unchanged": true,
+  "probe": {
+    "original_top_tie": false,
+    "original_nested_tie": true,
+    "fixed_top_tie": true,
+    "fixed_nested_tie": true,
+    "meta_model_output_and_input_share_weight": true,
+    "config_class_source": "/usr/local/lib/python3.12/dist-packages/transformers/models/qwen2_5_vl/configuration_qwen2_5_vl.py",
+    "tied_weight_mapping": {
+      "lm_head.weight": "model.language_model.embed_tokens.weight"
+    }
+  },
+  "excluded_attempt": {
+    "episodes": 256,
+    "successes": 0,
+    "turns": 1280,
+    "completion_tokens": 655360
+  },
+  "configuration_sha256": {
+    "original": "19eb5c3d5d15b77491d6ec554a141e9bfda6a31a24b79bc200ca1b82e0bd5e4d",
+    "compat": "fc032002d063e8a682883c49416c9fe0ea7f5fae2e6d1d866e7ebbdb8433e95f"
+  },
+  "rerun_successes": 150,
+  "rerun_episodes": 256,
+  "rerun_missing_output_head_warning": false
+}

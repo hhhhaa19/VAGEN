@@ -1,0 +1,391 @@
+[
+  {
+    "model": "A_test",
+    "setting": "D1",
+    "baseline": "B",
+    "episodes": 256,
+    "both_success": 125,
+    "rescued": 0,
+    "lost": 0,
+    "both_fail": 131,
+    "failure_transitions": [
+      {
+        "before": "DEADLOCK",
+        "after": "DEADLOCK",
+        "episodes": 50
+      },
+      {
+        "before": "DRIFT",
+        "after": "DRIFT",
+        "episodes": 12
+      },
+      {
+        "before": "LOOP",
+        "after": "LOOP",
+        "episodes": 24
+      },
+      {
+        "before": "SLOW",
+        "after": "SLOW",
+        "episodes": 45
+      },
+      {
+        "before": "SUCCESS",
+        "after": "SUCCESS",
+        "episodes": 125
+      }
+    ],
+    "pre_feedback_text_parity": "passed"
+  },
+  {
+    "model": "A_test",
+    "setting": "Ofull",
+    "baseline": "B",
+    "episodes": 256,
+    "both_success": 125,
+    "rescued": 0,
+    "lost": 0,
+    "both_fail": 131,
+    "failure_transitions": [
+      {
+        "before": "DEADLOCK",
+        "after": "DEADLOCK",
+        "episodes": 50
+      },
+      {
+        "before": "DRIFT",
+        "after": "DRIFT",
+        "episodes": 12
+      },
+      {
+        "before": "LOOP",
+        "after": "LOOP",
+        "episodes": 24
+      },
+      {
+        "before": "SLOW",
+        "after": "SLOW",
+        "episodes": 45
+      },
+      {
+        "before": "SUCCESS",
+        "after": "SUCCESS",
+        "episodes": 125
+      }
+    ],
+    "pre_feedback_text_parity": "passed"
+  },
+  {
+    "model": "A_test",
+    "setting": "G",
+    "baseline": "B",
+    "episodes": 256,
+    "both_success": 125,
+    "rescued": 0,
+    "lost": 0,
+    "both_fail": 131,
+    "failure_transitions": [
+      {
+        "before": "DEADLOCK",
+        "after": "DEADLOCK",
+        "episodes": 50
+      },
+      {
+        "before": "DRIFT",
+        "after": "DEADLOCK",
+        "episodes": 1
+      },
+      {
+        "before": "DRIFT",
+        "after": "DRIFT",
+        "episodes": 11
+      },
+      {
+        "before": "LOOP",
+        "after": "LOOP",
+        "episodes": 24
+      },
+      {
+        "before": "SLOW",
+        "after": "DEADLOCK",
+        "episodes": 1
+      },
+      {
+        "before": "SLOW",
+        "after": "DRIFT",
+        "episodes": 2
+      },
+      {
+        "before": "SLOW",
+        "after": "LOOP",
+        "episodes": 2
+      },
+      {
+        "before": "SLOW",
+        "after": "SLOW",
+        "episodes": 40
+      },
+      {
+        "before": "SUCCESS",
+        "after": "SUCCESS",
+        "episodes": 125
+      }
+    ],
+    "pre_feedback_text_parity": "passed"
+  },
+  {
+    "model": "A_test",
+    "setting": "R",
+    "baseline": "B",
+    "episodes": 256,
+    "both_success": 125,
+    "rescued": 0,
+    "lost": 0,
+    "both_fail": 131,
+    "failure_transitions": [
+      {
+        "before": "DEADLOCK",
+        "after": "DEADLOCK",
+        "episodes": 50
+      },
+      {
+        "before": "DRIFT",
+        "after": "DRIFT",
+        "episodes": 12
+      },
+      {
+        "before": "LOOP",
+        "after": "DRIFT",
+        "episodes": 2
+      },
+      {
+        "before": "LOOP",
+        "after": "LOOP",
+        "episodes": 22
+      },
+      {
+        "before": "SLOW",
+        "after": "SLOW",
+        "episodes": 45
+      },
+      {
+        "before": "SUCCESS",
+        "after": "SUCCESS",
+        "episodes": 125
+      }
+    ],
+    "pre_feedback_text_parity": "passed"
+  },
+  {
+    "model": "B_test",
+    "setting": "D1",
+    "baseline": "B",
+    "episodes": 256,
+    "both_success": 125,
+    "rescued": 0,
+    "lost": 0,
+    "both_fail": 131,
+    "failure_transitions": [
+      {
+        "before": "DEADLOCK",
+        "after": "DEADLOCK",
+        "episodes": 57
+      },
+      {
+        "before": "DRIFT",
+        "after": "DEADLOCK",
+        "episodes": 1
+      },
+      {
+        "before": "DRIFT",
+        "after": "DRIFT",
+        "episodes": 7
+      },
+      {
+        "before": "LOOP",
+        "after": "LOOP",
+        "episodes": 26
+      },
+      {
+        "before": "NO_ACTION",
+        "after": "NO_ACTION",
+        "episodes": 1
+      },
+      {
+        "before": "SLOW",
+        "after": "SLOW",
+        "episodes": 39
+      },
+      {
+        "before": "SUCCESS",
+        "after": "SUCCESS",
+        "episodes": 125
+      }
+    ],
+    "pre_feedback_text_parity": "passed"
+  },
+  {
+    "model": "B_test",
+    "setting": "Ofull",
+    "baseline": "B",
+    "episodes": 256,
+    "both_success": 125,
+    "rescued": 0,
+    "lost": 0,
+    "both_fail": 131,
+    "failure_transitions": [
+      {
+        "before": "DEADLOCK",
+        "after": "DEADLOCK",
+        "episodes": 57
+      },
+      {
+        "before": "DRIFT",
+        "after": "DEADLOCK",
+        "episodes": 1
+      },
+      {
+        "before": "DRIFT",
+        "after": "DRIFT",
+        "episodes": 4
+      },
+      {
+        "before": "DRIFT",
+        "after": "LOOP",
+        "episodes": 3
+      },
+      {
+        "before": "LOOP",
+        "after": "DRIFT",
+        "episodes": 1
+      },
+      {
+        "before": "LOOP",
+        "after": "LOOP",
+        "episodes": 25
+      },
+      {
+        "before": "NO_ACTION",
+        "after": "NO_ACTION",
+        "episodes": 1
+      },
+      {
+        "before": "SLOW",
+        "after": "SLOW",
+        "episodes": 39
+      },
+      {
+        "before": "SUCCESS",
+        "after": "SUCCESS",
+        "episodes": 125
+      }
+    ],
+    "pre_feedback_text_parity": "passed"
+  },
+  {
+    "model": "B_test",
+    "setting": "G",
+    "baseline": "B",
+    "episodes": 256,
+    "both_success": 125,
+    "rescued": 0,
+    "lost": 0,
+    "both_fail": 131,
+    "failure_transitions": [
+      {
+        "before": "DEADLOCK",
+        "after": "DEADLOCK",
+        "episodes": 57
+      },
+      {
+        "before": "DRIFT",
+        "after": "DEADLOCK",
+        "episodes": 1
+      },
+      {
+        "before": "DRIFT",
+        "after": "DRIFT",
+        "episodes": 6
+      },
+      {
+        "before": "DRIFT",
+        "after": "LOOP",
+        "episodes": 1
+      },
+      {
+        "before": "LOOP",
+        "after": "LOOP",
+        "episodes": 26
+      },
+      {
+        "before": "NO_ACTION",
+        "after": "NO_ACTION",
+        "episodes": 1
+      },
+      {
+        "before": "SLOW",
+        "after": "SLOW",
+        "episodes": 39
+      },
+      {
+        "before": "SUCCESS",
+        "after": "SUCCESS",
+        "episodes": 125
+      }
+    ],
+    "pre_feedback_text_parity": "passed"
+  },
+  {
+    "model": "B_test",
+    "setting": "R",
+    "baseline": "B",
+    "episodes": 256,
+    "both_success": 125,
+    "rescued": 0,
+    "lost": 0,
+    "both_fail": 131,
+    "failure_transitions": [
+      {
+        "before": "DEADLOCK",
+        "after": "DEADLOCK",
+        "episodes": 57
+      },
+      {
+        "before": "DRIFT",
+        "after": "DRIFT",
+        "episodes": 8
+      },
+      {
+        "before": "LOOP",
+        "after": "DRIFT",
+        "episodes": 1
+      },
+      {
+        "before": "LOOP",
+        "after": "LOOP",
+        "episodes": 24
+      },
+      {
+        "before": "LOOP",
+        "after": "SLOW",
+        "episodes": 1
+      },
+      {
+        "before": "NO_ACTION",
+        "after": "NO_ACTION",
+        "episodes": 1
+      },
+      {
+        "before": "SLOW",
+        "after": "SLOW",
+        "episodes": 39
+      },
+      {
+        "before": "SUCCESS",
+        "after": "SUCCESS",
+        "episodes": 125
+      }
+    ],
+    "pre_feedback_text_parity": "passed"
+  }
+]

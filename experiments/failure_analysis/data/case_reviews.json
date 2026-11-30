@@ -1,0 +1,497 @@
+{
+  "method": "Purposive, unblinded case inspection; human confirmation of the existing judgments was reported by the contributor. Reviewer identity is not published. This is not an independent inter-rater agreement study. Automated replay and failure classification are separate from case review.",
+  "cases": [
+    {
+      "case_id": "R01",
+      "phase": "initial",
+      "group": "initial_a100_default_B",
+      "seed": 10201,
+      "label": "SLOW",
+      "secondary": [
+        "malformed_output",
+        "later_no_action"
+      ],
+      "source_sha256": "45c53c14ad6d1632fe9a7efe89b4ebcffc8c1f407977d392595001d2b03d679b",
+      "review_status": "human_confirmed"
+    },
+    {
+      "case_id": "R02",
+      "phase": "initial",
+      "group": "initial_newprompt_B",
+      "seed": 11041,
+      "label": "DRIFT",
+      "secondary": [
+        "detour"
+      ],
+      "source_sha256": "9a12cf38f3e1603c1a3155771f315a162715edbc10c73aca1fc065b55dcb8de5",
+      "review_status": "human_confirmed"
+    },
+    {
+      "case_id": "R03",
+      "phase": "initial",
+      "group": "initial_newprompt_B",
+      "seed": 11632,
+      "label": "DEADLOCK",
+      "secondary": [
+        "blocked_action"
+      ],
+      "source_sha256": "4a4d5d9040b5d915eeae6bc0bd7474eb31a1a6cf4ccfab398c51a3217ddb84eb",
+      "review_status": "human_confirmed"
+    },
+    {
+      "case_id": "R04",
+      "phase": "initial",
+      "group": "initial_newprompt_B",
+      "seed": 11226,
+      "label": "SLOW",
+      "secondary": [
+        "last_action_regression"
+      ],
+      "source_sha256": "bd549be52b07a276758227ff8744aad7553e1080bea28f3c7e97943e00b5bdef",
+      "review_status": "human_confirmed"
+    },
+    {
+      "case_id": "R05",
+      "phase": "initial",
+      "group": "initial_newprompt_B",
+      "seed": 10219,
+      "label": "SUCCESS",
+      "secondary": [],
+      "source_sha256": "fb811e92c3b6ff52bf024cda8d19a6d63a88e93b764c852bee8dc9ab521e55b2",
+      "review_status": "human_confirmed"
+    },
+    {
+      "case_id": "R06",
+      "phase": "initial",
+      "group": "initial_a100_default_B",
+      "seed": 10193,
+      "label": "NO_ACTION",
+      "secondary": [
+        "malformed_output"
+      ],
+      "source_sha256": "0906534dcc58c37e22a59692f9b820191c58cd3f0c5da0258d93b817740ec9a1",
+      "review_status": "human_confirmed"
+    },
+    {
+      "case_id": "R07",
+      "phase": "initial",
+      "group": "initial_a100_default_B",
+      "seed": 11156,
+      "label": "DRIFT",
+      "secondary": [
+        "malformed_output",
+        "later_no_action"
+      ],
+      "source_sha256": "111fe9b198a94527274e792199e479be0ecc110e0af302614ed7d977331210bf",
+      "review_status": "human_confirmed"
+    },
+    {
+      "case_id": "R08",
+      "phase": "initial",
+      "group": "initial_a100_default_B",
+      "seed": 10031,
+      "label": "SUCCESS",
+      "secondary": [
+        "blocked_action",
+        "inaccurate_description"
+      ],
+      "source_sha256": "374b939754b32a37ca2c722e1434a271d87a53b6ce3d9a4d144228d831c973f9",
+      "review_status": "human_confirmed"
+    },
+    {
+      "case_id": "R09",
+      "phase": "initial",
+      "group": "initial_newprompt_B",
+      "seed": 11663,
+      "label": "LOOP",
+      "secondary": [
+        "blocked_action"
+      ],
+      "source_sha256": "ded2035665e5f059149bb66888442a88a041c3deb3309498213989e0b54870a0",
+      "review_status": "human_confirmed"
+    },
+    {
+      "case_id": "R10",
+      "phase": "initial",
+      "group": "initial_a100_default_B",
+      "seed": 10141,
+      "label": "NO_ACTION",
+      "secondary": [
+        "malformed_output"
+      ],
+      "source_sha256": "72a0b73e9b4a197ed7e3a96506d798f03251c841624ce81959d79ff561c060ad",
+      "review_status": "human_confirmed"
+    },
+    {
+      "case_id": "R11",
+      "phase": "initial",
+      "group": "initial_newprompt_B",
+      "seed": 11378,
+      "label": "DRIFT",
+      "secondary": [
+        "blocked_action",
+        "inaccurate_description"
+      ],
+      "source_sha256": "4fc72e9d1306dfd19b9472cc04b58245339acecc0e3b8da0117bc030a8b4c1b0",
+      "review_status": "human_confirmed"
+    },
+    {
+      "case_id": "R12",
+      "phase": "initial",
+      "group": "initial_a100_default_B",
+      "seed": 11651,
+      "label": "DEADLOCK",
+      "secondary": [
+        "malformed_output",
+        "later_no_action"
+      ],
+      "source_sha256": "5401a0478b79827b17db22eb24894e5924db9c45c395842dc92a98329dd33059",
+      "review_status": "human_confirmed"
+    },
+    {
+      "case_id": "R13",
+      "phase": "initial",
+      "group": "initial_main400_B",
+      "seed": 10131,
+      "label": "DEADLOCK",
+      "secondary": [
+        "blocked_action",
+        "unparseable_relations"
+      ],
+      "source_sha256": "5e78c9648035456dc4576265fa9c6e6703f683742c74cc4364ff9ef84f1a11a7",
+      "review_status": "human_confirmed"
+    },
+    {
+      "case_id": "R14",
+      "phase": "initial",
+      "group": "initial_a100_default_B",
+      "seed": 11233,
+      "label": "NO_ACTION",
+      "secondary": [
+        "malformed_output"
+      ],
+      "source_sha256": "cbd0b1f6f7f70690ef8422fdbb6012241c3dddd22259581accf158861f7d46f7",
+      "review_status": "human_confirmed"
+    },
+    {
+      "case_id": "R15",
+      "phase": "initial",
+      "group": "initial_newprompt_B",
+      "seed": 10701,
+      "label": "DEADLOCK",
+      "secondary": [
+        "unsupported_action_text"
+      ],
+      "source_sha256": "2ff1bb2f2315f468a650cc615bf29f2160650fab55c361734908d8561abe2229",
+      "review_status": "human_confirmed"
+    },
+    {
+      "case_id": "R16",
+      "phase": "initial",
+      "group": "initial_newprompt_B",
+      "seed": 11436,
+      "label": "NO_ACTION",
+      "secondary": [
+        "unsupported_action_text",
+        "format_vs_action"
+      ],
+      "source_sha256": "1a03756a413066066673e736aa9042a1bd2da18296a6897466a7f58a441dd953",
+      "review_status": "human_confirmed"
+    },
+    {
+      "case_id": "R17",
+      "phase": "initial",
+      "group": "initial_newprompt_B",
+      "seed": 10310,
+      "label": "LOOP",
+      "secondary": [
+        "blocked_action"
+      ],
+      "source_sha256": "a682f8f6214687652b7058010ec2461a514fd4d00a9c928aaa94ada3d0a4f0a9",
+      "review_status": "human_confirmed"
+    },
+    {
+      "case_id": "R18",
+      "phase": "initial",
+      "group": "initial_a100_default_B",
+      "seed": 10589,
+      "label": "NO_ACTION",
+      "secondary": [
+        "malformed_output"
+      ],
+      "source_sha256": "b4987dc67780df1923b098f79721eadadd3e680cb68d693394ec3deba7fc548c",
+      "review_status": "human_confirmed"
+    },
+    {
+      "case_id": "R19",
+      "phase": "initial",
+      "group": "initial_main400_B",
+      "seed": 10353,
+      "label": "DRIFT",
+      "secondary": [
+        "detour",
+        "inaccurate_description"
+      ],
+      "source_sha256": "0799e692c75aa47b9e479653a6c0a6a6b5d51256ff1b02b5392f029b1cdbedb9",
+      "review_status": "human_confirmed"
+    },
+    {
+      "case_id": "R20",
+      "phase": "initial",
+      "group": "initial_main400_B",
+      "seed": 11406,
+      "label": "DEADLOCK",
+      "secondary": [
+        "blocked_action"
+      ],
+      "source_sha256": "3288eb68ca61aaccd6f95954b185cf93daa74a6e9c2cbe1c8ef0d197112bf524",
+      "review_status": "human_confirmed"
+    },
+    {
+      "case_id": "R21",
+      "phase": "initial",
+      "group": "initial_main400_B",
+      "seed": 11138,
+      "label": "SUCCESS",
+      "secondary": [
+        "inaccurate_description"
+      ],
+      "source_sha256": "51e2c79a43406842f77a4f4fba7ccffad6a0690517817e9399f01782c1e73af4",
+      "review_status": "human_confirmed"
+    },
+    {
+      "case_id": "R22",
+      "phase": "initial",
+      "group": "initial_main400_B",
+      "seed": 10760,
+      "label": "LOOP",
+      "secondary": [
+        "blocked_action"
+      ],
+      "source_sha256": "c8cf5dd44d17265e8376096974195019a5da91a1e7111486a5bc733816ab5175",
+      "review_status": "human_confirmed"
+    },
+    {
+      "case_id": "R23",
+      "phase": "initial",
+      "group": "initial_newprompt_B",
+      "seed": 11080,
+      "label": "SLOW",
+      "secondary": [
+        "blocked_action",
+        "inaccurate_description"
+      ],
+      "source_sha256": "10200bf9f484568506b3889415ac26441e57f785930d3c359b5ff1055ef91b8b",
+      "review_status": "human_confirmed"
+    },
+    {
+      "case_id": "R24",
+      "phase": "initial",
+      "group": "initial_main400_B",
+      "seed": 10957,
+      "label": "LOOP",
+      "secondary": [
+        "blocked_action"
+      ],
+      "source_sha256": "159efa607e531dfd5ab816c7537d4602619efc95509f2cd8c6705c2d4c83d70d",
+      "review_status": "human_confirmed"
+    },
+    {
+      "case_id": "R25",
+      "phase": "initial",
+      "group": "initial_main400_B",
+      "seed": 10562,
+      "label": "SLOW",
+      "secondary": [
+        "effective_action_cycle"
+      ],
+      "source_sha256": "d8a347473aa278a0492ff88f35cdfdf50ab6fa465cc1ab92b359a5d73a600521",
+      "review_status": "human_confirmed"
+    },
+    {
+      "case_id": "R26",
+      "phase": "initial",
+      "group": "initial_main400_B",
+      "seed": 10858,
+      "label": "LOOP",
+      "secondary": [
+        "blocked_action"
+      ],
+      "source_sha256": "b6028a73fc789718ef388c09ffe05a19994b86851284499a253f965088f524ea",
+      "review_status": "human_confirmed"
+    },
+    {
+      "case_id": "R27",
+      "phase": "initial",
+      "group": "initial_main400_B",
+      "seed": 11434,
+      "label": "DRIFT",
+      "secondary": [
+        "blocked_action",
+        "detour"
+      ],
+      "source_sha256": "23263da39f1f81198459aded70e55e3ba11f5cc4a5201daa6d903cd843a2c5ef",
+      "review_status": "human_confirmed"
+    },
+    {
+      "case_id": "R28",
+      "phase": "initial",
+      "group": "initial_main400_B",
+      "seed": 10304,
+      "label": "SLOW",
+      "secondary": [
+        "blocked_action"
+      ],
+      "source_sha256": "d9664f74c5ba795e813df2dc49d3d2ab6dd2ceeab6b218b3c2db05455860d56d",
+      "review_status": "human_confirmed"
+    },
+    {
+      "case_id": "S01",
+      "phase": "posthoc_five_turn",
+      "group": "five_turn_newprompt_B",
+      "seed": 10028,
+      "finding": "The second Right pushes the box against the right boundary, while its target is in the previous column. It cannot be pushed left because the player would have to stand outside the map. Turns 4 and 5 move the player but cannot undo this deadlock; more turns do not repair it.",
+      "review_status": "human_confirmed"
+    },
+    {
+      "case_id": "S02",
+      "phase": "posthoc_five_turn",
+      "group": "five_turn_newprompt_B",
+      "seed": 11080,
+      "finding": "After two Up pushes the box is on the top row, immediately right of the target. Right/Up/Left would solve it in the three turns then remaining. Instead, turns 3, 4 and 5 all repeat blocked Up pushes. The original SLOW label becomes LOOP; additional time exposes repetition rather than producing recovery.",
+      "review_status": "human_confirmed"
+    },
+    {
+      "case_id": "S03",
+      "phase": "posthoc_five_turn",
+      "group": "five_turn_newprompt_B",
+      "seed": 11436,
+      "finding": "All five responses have complete required tags, but their answers are Chinese direction words. The execution lists remain empty and the map never changes. Two extra turns do not fix this action-interface failure.",
+      "review_status": "human_confirmed"
+    },
+    {
+      "case_id": "S04",
+      "phase": "posthoc_five_turn",
+      "group": "five_turn_newprompt_D1",
+      "seed": 11679,
+      "finding": "The turn-2 warning correctly detects a mismatch, but current perception also misplaces the box. Regeneration changes draft Right to Down, pushing the box onto the bottom row away from its target and making it unsolvable. Turns 4 and 5, including another warning on turn 5, cannot reverse the deadlock. This is state-level harm, not a lost baseline success.",
+      "review_status": "human_confirmed"
+    },
+    {
+      "case_id": "S05",
+      "phase": "posthoc_five_turn",
+      "group": "five_turn_newprompt_B",
+      "seed": 11897,
+      "finding": "The first Right pushes the box below its target. Turn 2 repeats Right into a wall; turn 3 moves Left, turn 4 returns Right, and turn 5 hits the same wall again. Down/Right/Up would still solve it after the final state. The fixed adjacent-turn repeat rule does not count the separated blocked moves, so SLOW hides this wider cycle. Five turns were insufficient for this trajectory; this does not imply longer limits could never help.",
+      "review_status": "human_confirmed"
+    },
+    {
+      "case_id": "S06",
+      "phase": "posthoc_five_turn",
+      "group": "five_turn_newprompt_O",
+      "seed": 11378,
+      "finding": "Oracle reminders change turn-2 Right to Left and turn-3 Right to Up, returning to the original column and then pushing the box toward the target. However, on turns 4 and 5 the final actions remain Right despite correct reminders that the box is above/left. The player moves away again; the earlier progress does not become success. Extra feedback and extra time are therefore insufficient in this example.",
+      "review_status": "human_confirmed"
+    },
+    {
+      "case_id": "C01",
+      "phase": "formal",
+      "group": "formal_A_test_Ofull",
+      "seed": 11897,
+      "label": "DRIFT",
+      "finding": "The only main400 Ofull answer change is an invalid-string substitution with no executed move.",
+      "source_sha256": "2ae15521f8f457ab0a5e9d582a572820e8be55593bef9d2258e908840b39a069",
+      "review_status": "human_confirmed"
+    },
+    {
+      "case_id": "C02",
+      "phase": "formal",
+      "group": "formal_B_test_Ofull",
+      "seed": 10372,
+      "label": "DEADLOCK",
+      "finding": "Full perception correction leaves the harmful action unchanged.",
+      "source_sha256": "d5968e624c788928524147a403bb7a5dfedddff9a6c90c481f77904b4a3a29e6",
+      "review_status": "human_confirmed"
+    },
+    {
+      "case_id": "C03",
+      "phase": "formal",
+      "group": "formal_B_test_Ofull",
+      "seed": 11104,
+      "label": "LOOP",
+      "finding": "A fully corrected description coexists with a repeated blocked push.",
+      "source_sha256": "0033173406aacbd88be5d76b1da37f8027fd36ef9a46c03845f29d23290aa6c4",
+      "review_status": "human_confirmed"
+    },
+    {
+      "case_id": "C04",
+      "phase": "formal",
+      "group": "formal_B_test_Ofull",
+      "seed": 10494,
+      "label": "SLOW",
+      "finding": "Correct perception does not supply the remaining plan; wall adjacency alone is not deadlock.",
+      "source_sha256": "b9eec8734835fa03b359bbe93c0bc0fe8b40a551fb1f7abc532461de6e4170db",
+      "review_status": "human_confirmed"
+    },
+    {
+      "case_id": "C05",
+      "phase": "formal",
+      "group": "formal_B_test_Ofull",
+      "seed": 11030,
+      "label": "LOOP",
+      "finding": "Ofull sometimes makes real progress, but the episode still exhausts the turn limit.",
+      "source_sha256": "2a769743648e5bb81e04f1c64203f039a72bded152ad59119d554dc47c6ad09b",
+      "review_status": "human_confirmed"
+    },
+    {
+      "case_id": "C06",
+      "phase": "formal",
+      "group": "formal_B_test_Ofull",
+      "seed": 11679,
+      "label": "DEADLOCK",
+      "finding": "Even a true-state reminder can induce deadlock; this is state harm, not a lost baseline win.",
+      "source_sha256": "c9c0eb701c6eb10d3fd2e6c5c8957f733fea1c43be722d970a28bd1b1fcc1def",
+      "review_status": "human_confirmed"
+    },
+    {
+      "case_id": "C07",
+      "phase": "formal",
+      "group": "formal_B_test_Ofull",
+      "seed": 11520,
+      "label": "DRIFT",
+      "finding": "A locally useful correction is undone on the following turn.",
+      "source_sha256": "55d1edcd5ee1c26735d0c52ec26d654e36fa35a14e106f60c285eef6b16ca86d",
+      "review_status": "human_confirmed"
+    },
+    {
+      "case_id": "C08",
+      "phase": "formal",
+      "group": "formal_B_test_Ofull",
+      "seed": 10580,
+      "label": "DEADLOCK",
+      "finding": "Parser failure can prevent oracle feedback before an irreversible mistake.",
+      "source_sha256": "2a6fc7ce1ed3456ec5e3c7e65a5f4009b98565c19211f175e30b92fae0e03a48",
+      "review_status": "human_confirmed"
+    },
+    {
+      "case_id": "C09",
+      "phase": "formal",
+      "group": "formal_B_test_G",
+      "seed": 11897,
+      "label": "DRIFT",
+      "finding": "A generic recheck can replace a blocked move with a legal but regressive move.",
+      "source_sha256": "0c7bb83f1ae88f9f782cb67c2c47e6e044a5f938d3b260339c5f9cd1e9e8f3de",
+      "review_status": "human_confirmed"
+    },
+    {
+      "case_id": "C10",
+      "phase": "formal",
+      "group": "formal_B_test_R",
+      "seed": 10925,
+      "label": "DRIFT",
+      "finding": "Obeying the no-repeat reminder does not guarantee progress.",
+      "source_sha256": "c17cd59757d7442f68e98909e490be41076f332ab6d08b826f9ae8f5d1018276",
+      "review_status": "human_confirmed"
+    }
+  ]
+}

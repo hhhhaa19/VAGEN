@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "groups": 22,
+  "episode_evaluations": 5632,
+  "unique_test_maps": 256,
+  "case_records_checked": 44,
+  "formal_pairwise_comparisons": 8,
+  "gpu_required": false,
+  "scope": "Transitions, outcomes, failure taxonomy, paired comparisons and stored-score aggregation. Does not rerun model generation or recompute text parsing from omitted original text."
+}
