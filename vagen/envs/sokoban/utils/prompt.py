@@ -1,3 +1,19 @@
+import os
+
+# Optional rules that say what <perception> and <prediction> refer to. Off by default, so the
+# prompt is unchanged. Set SOKOBAN_PREDICTION_RULES=1 to add them; checkpoint
+# newprompt_w5_step100 was trained with them and must be evaluated with them.
+PREDICTION_RULES = """
+- <perception> describes the current image, before you act.
+- <prediction> describes the state AFTER all actions in your <answer> have been executed, relative to where the player will be then. Do not describe the actions themselves.
+- Most moves leave these coarse relations unchanged; if a relation will not change, copy it from your <perception>."""
+
+
+def prediction_rules():
+    """The extra rules when SOKOBAN_PREDICTION_RULES=1, otherwise an empty string."""
+    return PREDICTION_RULES if os.environ.get("SOKOBAN_PREDICTION_RULES") == "1" else ""
+
+
 def system_prompt():
     """Return the system prompt for Sokoban solver"""
     return """You are a Sokoban solver.
@@ -96,7 +112,7 @@ Rules for <perception> and <prediction>:
 - Always use the phrasing pattern:
   "X is <vertical> and <horizontal> of the player".
 - Do NOT use the word `same` alone.
-- Do not include any extra information.
+- Do not include any extra information.{prediction_rules()}
 
 Rules for <answer>:
 - Output 1 to {max_actions_per_step} action(s).
@@ -177,7 +193,7 @@ Rules for <perception> and <prediction>:
 - Always use the phrasing pattern:
   "X is <vertical> and <horizontal> of the player".
 - Do NOT use the word `same` alone.
-- Do not include any extra information.
+- Do not include any extra information.{prediction_rules()}
 
 Rules for <answer>:
 - Output 1 to {max_actions_per_step} action(s).
